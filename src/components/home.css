@@ -1,0 +1,410 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.home-page {
+  width: 100%;
+  font-family: Arial, sans-serif;
+}
+
+/* HERO IMAGE */
+.hero {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: relative;
+  overflow: hidden;
+  background: #18394b;
+}
+
+.hero-image {
+  width: 100%;
+  min-height: 90vh; /* Screen height-ku etha maari perusa aagum */
+  background-image: url('../images/pic.jpg'); /* Unga image path kudunga */
+  background-size: cover; /* Image-a stretch pannama full-aa cover pannum */
+  background-position: center; /* Image center-la irukkum */
+  background-repeat: no-repeat;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.30);
+}
+
+.hero-content {
+  position: absolute;
+  z-index: 2;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 90%;
+  text-align: center;
+  color: white;
+}
+
+.hero-small {
+  font-size: 14px;
+  letter-spacing: 4px;
+  margin-bottom: 18px;
+}
+
+.hero-content h1 {
+  font-size: 58px;
+  margin-bottom: 18px;
+}
+
+.hero-content p {
+  font-size: 18px;
+  line-height: 1.6;
+  margin-bottom: 28px;
+}
+
+.hero-btn,
+.section-btn {
+  display: inline-block;
+  padding: 13px 28px;
+  background: #ff7043;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.hero-btn:hover,
+.section-btn:hover {
+  background: #e6532b;
+  transform: translateY(-3px);
+}
+
+/* WELCOME */
+.welcome-section {
+  text-align: center;
+  padding: 65px 20px;
+}
+
+.section-label {
+  color: #ff7043;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 3px;
+  margin-bottom: 12px;
+}
+
+.welcome-section h2,
+.destination-section h2,
+.why-section h2 {
+  color: #102d40;
+  font-size: 32px;
+  margin-bottom: 18px;
+}
+
+.welcome-section > p:last-child {
+  max-width: 700px;
+  margin: auto;
+  color: #666;
+  line-height: 1.8;
+}
+
+/* DESTINATIONS */
+.destination-section {
+  background: #f3f7f9;
+  text-align: center;
+  padding: 65px 25px;
+}
+
+.destination-cards,
+.why-cards {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  margin: 35px 0;
+}
+
+.destination-card,
+.why-card {
+  background: white;
+  width: 280px;
+  padding: 35px 22px;
+  border-radius: 10px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.destination-card:hover,
+.why-card:hover {
+  transform: translateY(-7px);
+}
+
+.destination-card span,
+.why-card span {
+  font-size: 42px;
+}
+
+.destination-card h3,
+.why-card h3 {
+  color: #102d40;
+  margin: 18px 0 12px;
+}
+
+.destination-card p,
+.why-card p {
+  color: #666;
+  line-height: 1.6;
+}
+
+/* WHY CHOOSE US */
+.why-section {
+  text-align: center;
+  padding: 65px 25px;
+}
+
+/* FINAL SECTION */
+.home-cta {
+  background: #102d40;
+  color: white;
+  text-align: center;
+  padding: 65px 20px;
+}
+
+.home-cta h2 {
+  font-size: 30px;
+  margin-bottom: 15px;
+}
+
+.home-cta p {
+  margin-bottom: 25px;
+}
+
+/* MOBILE VIEW */
+@media (max-width: 768px) {
+  .hero {
+    height: 350px;
+  }
+
+  .hero-content h1 {
+    font-size: 35px;
+  }
+
+  .hero-content p {
+    font-size: 15px;
+  }
+
+.welcome-section h2,
+.destination-section h2,
+.why-section h2 {
+    font-size: 25px;
+}
+.destination-card,.why-card {
+    width: 100%;
+  }
+}
+/* NAVBAR */
+.navbar {
+  width: 100%;
+  min-height: 70px;
+  background: #102d40;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 30px;
+  color: white;
+}
+
+.logo {
+    color: white;
+  font-size: 24px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 18px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+.nav-buttons {
+  display: flex;
+  gap: 10px;
+}
+/* TABLET VIEW */
+@media (max-width: 768px) {
+  .home-page{
+    width: 100%;
+    overflow-x: hidden;
+  }
+  .hero {
+    width: 100vw;
+    position: relative;
+    height: 380px;
+    overflow: hidden;
+    margin-left: calc(50% -50%);
+  }
+  .hero-image{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+  }
+  .hero-overlay{
+    position: absolute;
+    inset: 0;
+  }
+  .hero-content {
+    width: 90%;
+    padding: 10px;
+  }
+
+  .hero-content h1 {
+    font-size: 36px;
+  }
+
+  .hero-content p {
+    font-size: 15px;
+  }
+
+  .hero-small {
+    font-size: 11px;
+    letter-spacing: 2px;
+  }
+
+  .welcome-section,
+  .destination-section,
+  .why-section {
+    width: 100%;
+    padding: 35px 15px;
+    box-sizing: border-box;
+  }
+
+  .welcome-section h2,
+  .destination-section h2,
+  .why-section h2 {
+    font-size: 25px;
+  }
+
+  .destination-cards,
+  .why-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .destination-card,
+  .why-card {
+    width: 100%;
+    max-width: 350px;
+    box-sizing: border-box;
+  }
+
+  .home-cta {
+    padding: 40px 15px;
+  }
+
+  .home-cta h2 {
+    font-size: 24px;
+  }
+  .navbar {
+    flex-direction: column;
+    justify-content: center;
+    gap: 12px;
+    padding: 12px 8px;
+  }
+
+  .logo {
+    font-size: 20px;
+  }
+
+  .nav-links {
+    width: 100%;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .nav-links a {
+    font-size: 12px;
+  }
+
+  .nav-buttons {
+    justify-content: center;
+  }
+
+  .nav-buttons a {
+    padding: 7px 13px;
+    font-size: 12px;
+  }
+
+}
+/* NAVBAR */
+
+.navbar {
+  width: 100%;
+  min-height: 65px;
+  background: #102d40;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 25px;
+  color: white;
+  gap: 15px;
+}
+
+.logo {
+  color: white;
+  font-size: 22px;
+  white-space: nowrap;
+  margin: 0;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.nav-links a.active {
+  color: #ff7043;
+}
+
+.nav-buttons {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.nav-buttons a {
+  text-decoration: none;
+  padding: 9px 15px;
+  border-radius: 5px;
+  font-size: 13px;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.login-btn {
+  color: white;
+  border: 1px solid white;
+}
+
+.signup-btn {
+  color: white;
+  background: #ff7043;
+}
+

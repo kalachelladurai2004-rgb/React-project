@@ -1,0 +1,119 @@
+.package-page {
+  width: 100%;
+  min-height: 90vh;
+  padding: 60px 8%;
+  background-color: #f9fbfd;
+}
+
+.pkg-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.pkg-small {
+  color: #ff6b35;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin-bottom: 8px;
+}
+
+.pkg-header h1 {
+  color: #102a38;
+  font-size: 36px;
+}
+
+.pkg-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 30px;
+  align-items: center;
+}
+
+.pkg-card {
+  background: white;
+  padding: 35px 25px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  position: relative;
+  transition: transform 0.3s ease;
+}
+
+.pkg-card:hover {
+  transform: translateY(-8px);
+}
+
+/* நடுவில் உள்ள Popular கார்டை ஹைலைட் செய்ய */
+.pkg-card.popular {
+  border: 2px solid #ff6b35;
+  transform: scale(1.03);
+}
+
+.badge {
+  position: absolute;
+  top: -14px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #ff6b35;
+  color: white;
+  padding: 4px 14px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.pkg-card h3 {
+  color: #102a38;
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.pkg-price {
+  color: #ff6b35;
+  font-size: 38px;
+  margin-bottom: 8px;
+}
+
+.pkg-price span {
+  font-size: 15px;
+  color: #777;
+  font-weight: normal;
+}
+
+.pkg-sub {
+  color: #666;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+.pkg-list {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 30px;
+  text-align: left;
+}
+
+.pkg-list li {
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+  color: #333;
+  font-size: 15px;
+}
+
+.pkg-btn {
+  display: inline-block;
+  width: 100%;
+  padding: 12px;
+  background-color: #102a38;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+.pkg-btn:hover,.popular-btn {
+  background-color: #ff6b35;
+}
+.popular-btn:hover {
+  background-color: #e05624;
+}
